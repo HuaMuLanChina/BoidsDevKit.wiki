@@ -1,2 +1,2 @@
-Home
-Manual
+* Home
+* Manual
