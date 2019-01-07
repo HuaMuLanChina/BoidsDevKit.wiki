@@ -4,7 +4,7 @@ Content
 
 Home
 
-* Manual
+Manual
 * First Simulation
 
 Reference
