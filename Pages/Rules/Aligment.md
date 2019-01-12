@@ -1,7 +1,6 @@
-/// <summary>
-/// Align to neighbour's velocity 
-/// </summary>
-
+## _Summary_
+Align to neighbour's velocity
+## _Parameters_
 ### AlignmentRadius
 Range radius for aligment
 ### AlignmentFov
