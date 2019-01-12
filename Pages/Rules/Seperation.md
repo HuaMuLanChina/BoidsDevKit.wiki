@@ -1,3 +1,6 @@
+## _Summary_
+Keep a certain distance to neighbour boids.
+## _Parameters_
 ### SeperationRadius
 Range radius for seperation
 ### SeperationFov

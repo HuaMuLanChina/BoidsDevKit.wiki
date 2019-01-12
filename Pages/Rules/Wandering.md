@@ -1,3 +1,6 @@
+## _Summary_
+Wander to random direction.
+## _Parameters_
 ### CalcMethod
 * XYZ
 

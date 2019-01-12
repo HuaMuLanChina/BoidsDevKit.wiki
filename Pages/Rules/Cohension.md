@@ -1,3 +1,6 @@
+## _Summary_
+Move to neighbour average center.
+## _Parameters_
 ### CohesionRadius
 Range radius for cohesion
 ### CohesionFov

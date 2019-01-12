@@ -1,3 +1,6 @@
+## _Summary_
+Move to WayPoint position.
+## _Parameters_
 ### CalcMethod
 * XYZ
 
@@ -13,3 +16,5 @@
   Calculate final force in dimension yz.
 ### Position
 Waypoint position.
+### RuleWeight
+Weight used to compose the final force.
