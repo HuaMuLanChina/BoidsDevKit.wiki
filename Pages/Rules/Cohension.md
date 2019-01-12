@@ -6,9 +6,9 @@ Fov Range for cohesion
 Different method for cohesion
 * CohesionToAll
 
-Apply cohesion to all flock boids in the simulation grid.
+  Apply cohesion to all flock boids in the simulation grid.
 * CohesionToSelfFlock
 
-Apply cohesion to only this flock boids in the simulation grid.
+  Apply cohesion to only this flock boids in the simulation grid.
 ### RuleWeight
 Weight used to compose the final force.
