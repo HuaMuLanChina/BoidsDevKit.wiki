@@ -2,7 +2,7 @@ Content
 
 ***
 
-Home
+[Home](https://github.com/HuaMuLanChina/BoidsDevKit/wiki)
 
 Manual
 
@@ -14,8 +14,8 @@ Rule
 
 * [WeightedRule](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/WeightedRule)
   * [Alignment](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/First-Simulation)
-  * [Cohesion](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Cohesion)
-  * [Separation](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Separation)
+  * [Cohension](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Cohension)
+  * [Seperation](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Seperation)
   * [WayPoint](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/WayPoint)
   * [MinSpeed](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/MinSpeed)
   * [PathFollow](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/PathFollow)
