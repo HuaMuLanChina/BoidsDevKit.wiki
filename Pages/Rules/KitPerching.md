@@ -14,9 +14,11 @@
 
 ### Effect Distance
 
-    Within Effect Distance, Kit collider will produce a force to help a PBoid who want perching go perching.
-
-    Insider this effect distance  , this PBoid will exclusively have Perching force work on it.
+    Within Effect Distance, Kit collider will produce a force to help a PBoid 
+	
+	who want perching go perching. Insider this effect distance  , this PBoid 
+	
+	will exclusively have Perching force work on it.
 
 ### Inner Distance
 

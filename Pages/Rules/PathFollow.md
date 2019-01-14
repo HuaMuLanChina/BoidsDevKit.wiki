@@ -16,7 +16,9 @@
 
     The radius along the path. 
 
-    Distance large than the radius will produce a force to keep boid moving back to the path.
+    Distance large than the radius will 
+	
+	produce a force to keep boid moving back to the path.
 
 ### PredicFrame
 
@@ -24,6 +26,6 @@
 
 ### PredicDistance
 
-    When moving back,
-
-    Set the boid steering target which is PredicDistance in front of path direction on the path.
+    When moving back, Set the boid steering target which is PredicDistance in 
+	
+	front of path direction on the path.

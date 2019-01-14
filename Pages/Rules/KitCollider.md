@@ -14,7 +14,9 @@
 
 ### Effect Distance
 
-    Extend the Kit collider shape to a certain distance, boid inside the kit collider plus Effect Distance will be affected by this Kit Collider.
+    Extend the Kit collider shape to a certain distance, boid inside the kit collider plus 
+	
+	Effect Distance will be affected by this Kit Collider.
 
 ### M Is Draw Gizmos
 
