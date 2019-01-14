@@ -4,10 +4,12 @@
 
 ## _Hints_
 
-   For create 2d kit colliders, add empty Unity gameobject and attach proper
+   For creating 2d kit colliders, add empty Unity gameobject and attach proper
    kit collider to it. The important point is that give the gameobject with
    kit collider a Tag. And this Tag will be used in TagedWMCollider rule.
    TagedWMCollider rule will find collider by its ColliderTag setting.
+   
+   ![kit collider tag](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/Demo/Demo2DCollider-Tag.png)
    
    For flock setting, after add flock rules(Seperation,Alignment,Cohension...)
    , add TagedWMCollider rule to flock rules. Set proper tag used by kit collider.
