@@ -49,5 +49,6 @@
 	
 	  Another kind of MultiThreading model. 
 	  When there are multiple simulation(BoidManage) instance in Scene. 
-	  This Model will mix all simulation into big one in order to gain better MultiThread effect.
+	  This Model will mix all simulation into big one in order to gain better 
+	  MultiThread effect.
 	
