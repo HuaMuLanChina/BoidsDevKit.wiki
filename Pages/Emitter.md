@@ -1,15 +1,27 @@
 ## _Summary_
+
 Emitter UI interface for boids emitting.
+
 ## _Parameters_
+
 ### Count
+
 Count to emit.
+
 ### MaxSpeed
+
 MaxSpeed of boids going to emit.
+
 ### Position
+
 The born position of boids.
+
 ### Direction
+
 The born direction of boids.
+
 ### Type
+
 The born type of the boids.
 
 * BOID
