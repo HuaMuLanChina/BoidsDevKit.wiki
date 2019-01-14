@@ -20,9 +20,13 @@
 
 ### Inner Distance
 
-    After finish perching, A PBoid who was leaving the perhcing point and distance between the PBoid and perhcing point is larger than Inner Distance.
+    After finish perching, 
+	
+	A PBoid who was leaving the perhcing point and distance 
+	
+	between the PBoid and perhcing point is larger than Inner Distance
 
-    PBoid will receive any other rule force work on it.
+    will receive any other rule force work on it.
 
 ### Perching Normal
 

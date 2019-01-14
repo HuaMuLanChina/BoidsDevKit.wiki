@@ -6,7 +6,7 @@ Produce a forward force when speed  is lower than certain threshold.
 
 ### Threshold
 
-Speed threshold.
+    Speed threshold.
 
 ### RuleWeight
 
