@@ -52,4 +52,5 @@
 
 ### LSType
 
-    Different [Local Space](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Local-Space) generation method.
+    Different Local Space generation method.
+[Local Space](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Local-Space)
