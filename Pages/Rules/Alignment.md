@@ -16,13 +16,13 @@ Fov Range for aligment
 
     Different method for alignment
 
-* AlignToAll
+    * AlignToAll
 
-  Apply Alignment to all flock boids in the simulation grid.
+      Apply Alignment to all flock boids in the simulation grid.
   
-* AlignToSelfFlock
+    * AlignToSelfFlock
 
-  Apply Alignment to only this flock boids in the simulation grid.
+      Apply Alignment to only this flock boids in the simulation grid.
   
 ### RuleWeight
 
