@@ -8,6 +8,40 @@
 
 [First Simulation](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/First-Simulation)
 
+* Demo2DCollider
+
+* DemoBanking
+
+* DemoBox3DCollider
+
+* DemoCapsuleCollider
+
+* DemoFish
+
+* DemoParrallelFish
+
+* DemoParrallelFish2
+
+* DemoParticles
+
+* DemoPathFollow
+
+* DemoPerching
+
+* DemoSeagullShipWreck
+
+* DemoSeperationPriority
+
+* DemoSomeKindOfPredator
+
+* DemoSphereCollider
+
+* DemoVectorField
+
+* DemoWandering
+
+* DemoWayPoint
+
 ## Reference
 
 [Boids Manager](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/BoidsManager)
