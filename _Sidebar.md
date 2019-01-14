@@ -49,36 +49,36 @@
 
 ## Demo
 
-* [Demo2DCollider]
+* [Demo2DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Demo/Demo2DCollider)
 
-* [DemoBanking]
+* [DemoBanking](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Demo/DemoBanking)
 
-* [DemoBox3DCollider]
+* [DemoBox3DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Demo/DemoBox3DCollider)
 
-* [DemoCapsuleCollider]
+* [DemoCapsuleCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Demo/DemoCapsuleCollider)
 
-* [DemoFish]
+* [DemoFish](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Demo/DemoFish)
 
-* [DemoParrallelFish]
+* [DemoParrallelFish](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Demo/DemoParrallelFish)
 
-* [DemoParrallelFish2]
+* [DemoParrallelFish2](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Demo/DemoParrallelFish2)
 
-* [DemoParticles]
+* [DemoParticles](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Demo/DemoParticles)
 
-* [DemoPathFollow]
+* [DemoPathFollow](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Demo/DemoPathFollow)
 
-* [DemoPerching]
+* [DemoPerching](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Demo/DemoPerching)
 
-* [DemoSeagullShipWreck]
+* [DemoSeagullShipWreck](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Demo/DemoSeagullShipWreck)
 
-* [DemoSeperationPriority]
+* [DemoSeperationPriority](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Demo/DemoSeperationPriority)
 
-* [DemoSomeKindOfPredator]
+* [DemoSomeKindOfPredator](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Demo/DemoSomeKindOfPredator)
 
-* [DemoSphereCollider]
+* [DemoSphereCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Demo/DemoSphereCollider)
 
-* [DemoVectorField]
+* [DemoVectorField](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Demo/DemoVectorField)
 
-* [DemoWandering]
+* [DemoWandering](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Demo/DemoWandering)
 
-* [DemoWayPoint]
+* [DemoWayPoint](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Demo/DemoWayPoint)
