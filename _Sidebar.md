@@ -1,20 +1,14 @@
 # Content
 
-***
-
 [Home](https://github.com/HuaMuLanChina/BoidsDevKit/wiki)
 
 ## Manual
-
-***
 
 [Concept](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Concept)
 
 [First Simulation](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/First-Simulation)
 
 ## Reference
-
-***
 
 [Boids Manager](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/BoidsManager)
 
