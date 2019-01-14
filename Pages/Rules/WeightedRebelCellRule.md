@@ -1,4 +1,5 @@
 ## _Summary_
+
 One of basic rule types to produce a steering force for the simulation.
 
 Some kind of WeightedRule bind with simulation grid cell information.
