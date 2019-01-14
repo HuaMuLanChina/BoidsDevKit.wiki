@@ -12,15 +12,15 @@ The born direction of boids.
 ### Type
 The born type of the boids.
 
-    * BOID
+* BOID
 	
 	The most simple boid type for simultion.
 	
-	* PBOID
+* PBOID
 	
 	Boid type can apply perching rule.
 	
-	* SBOID
+* SBOID
 	
 	Boid type with 5 frame delayed for rendering. 
 	

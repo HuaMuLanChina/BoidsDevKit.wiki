@@ -13,7 +13,7 @@ Reference
 [Flock](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Flock)
 
 * [GeneralProperties](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/GeneralProperties)
-  * [Local Space](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Local Space)
+  * [Local Space](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Local-Space)
  
 * [Emitter](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Emitter)
  
@@ -22,7 +22,7 @@ Reference
 * Rule
 
   * [WeightedRule](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/WeightedRule)
-    * [Alignment](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/First-Simulation)
+    * [Alignment](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Alignment)
     * [Cohension](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Cohension)
     * [Seperation](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Seperation)
     * [WayPoint](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/WayPoint)
