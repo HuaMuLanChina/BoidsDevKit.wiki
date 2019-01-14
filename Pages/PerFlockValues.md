@@ -4,10 +4,10 @@
 
 ## _Parameters_
 
-* Values
+### Values
 
-  Different per flock value types.
+    Different per flock value types.
   
-  * Seperation Priority
+    * Seperation Priority
   
-    Define the priority for calculate seperation force.
+      Define the priority for calculate seperation force.

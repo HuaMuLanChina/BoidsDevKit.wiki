@@ -2,7 +2,7 @@
 
    Local space are used for yaw-roll-pitch style of steering controll.
 
-   How the final rendering vehicle is oriented.
+   Determin how the final rendering vehicles is oriented.
 
 ## _Parameters_
 
