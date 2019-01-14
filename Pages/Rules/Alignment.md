@@ -14,7 +14,7 @@ Fov Range for aligment
 
 ### Method
 
-Different method for alignment
+    Different method for alignment
 
 * AlignToAll
 
@@ -26,4 +26,4 @@ Different method for alignment
   
 ### RuleWeight
 
-Weight used to compose the final force.
+    Weight used to compose the final force.
