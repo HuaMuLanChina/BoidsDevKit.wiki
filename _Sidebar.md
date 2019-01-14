@@ -1,10 +1,10 @@
-Content
+#Content
 
 ***
 
 [Home](https://github.com/HuaMuLanChina/BoidsDevKit/wiki)
 
-Manual
+##Manual
 
 ***
 
@@ -12,7 +12,7 @@ Manual
 
 [First Simulation](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/First-Simulation)
 
-Reference
+##Reference
 
 ***
 
