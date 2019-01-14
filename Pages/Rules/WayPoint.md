@@ -1,31 +1,31 @@
 ## _Summary_
 
-Move to WayPoint position.
+   Move to WayPoint position.
 
 ## _Parameters_
 
 ### CalcMethod
 
-* XYZ
+    * XYZ
 
-  Calculate final force in dimension xyz.
+      Calculate final force in dimension xyz.
   
-* XY
+    * XY
 
-  Calculate final force in dimension xy.
+      Calculate final force in dimension xy.
   
-* XZ
+    * XZ
 
-  Calculate final force in dimension xz.
+      Calculate final force in dimension xz.
   
-* YZ
+    * YZ
 
-  Calculate final force in dimension yz.
+      Calculate final force in dimension yz.
   
 ### Position
 
-Waypoint position.
+    Waypoint position.
 
 ### RuleWeight
 
-Weight used to compose the final force.
+    Weight used to compose the final force.

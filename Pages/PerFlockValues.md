@@ -1,6 +1,6 @@
 ## _Summary_
 
-Define a per flock value for rule force or something else.
+   Define a per flock value for rule force or something else.
 
 ## _Parameters_
 
@@ -10,4 +10,4 @@ Define a per flock value for rule force or something else.
   
   * Seperation Priority
   
-  Define the priority for calculate seperation force.
+    Define the priority for calculate seperation force.

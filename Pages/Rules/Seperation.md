@@ -1,29 +1,29 @@
 ## _Summary_
 
-Keep a certain distance to neighbour boids.
+   Keep a certain distance to neighbour boids.
 
 ## _Parameters_
 
 ### SeperationRadius
 
-Range radius for seperation
+    Range radius for seperation
 
 ### SeperationFov
 
-Fov Range for seperation
+    Fov Range for seperation
 
 ### Method
 
-Different method for seperation
+    Different method for seperation
 
-* CohesionToAll
+    * CohesionToAll
 
-  Apply seperation to all flock boids in the simulation grid.
+      Apply seperation to all flock boids in the simulation grid.
   
-* CohesionToSelfFlock
+    * CohesionToSelfFlock
 
-  Apply seperation to only this flock boids in the simulation grid.
+      Apply seperation to only this flock boids in the simulation grid.
   
 ### RuleWeight
 
-Weight used to compose the final force.
+    Weight used to compose the final force.

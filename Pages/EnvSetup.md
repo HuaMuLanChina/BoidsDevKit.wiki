@@ -1,6 +1,6 @@
 ## _Summary_
 
-A Fixed spatial grid for simulation.
+   A Fixed spatial grid for simulation.
 
 ## _Parameters_
 

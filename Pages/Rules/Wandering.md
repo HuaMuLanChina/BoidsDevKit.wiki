@@ -1,39 +1,39 @@
 ## _Summary_
 
-Wander to random direction.
+   Wander to random direction.
 
 ## _Parameters_
 
 ### CalcMethod
 
-* XYZ
+    * XYZ
 
-  Calculate final force in dimension xyz.
+      Calculate final force in dimension xyz.
   
-* XY
+    * XY
 
-  Calculate final force in dimension xy.
+      Calculate final force in dimension xy.
   
-* XZ
+    * XZ
 
-  Calculate final force in dimension xz.
+      Calculate final force in dimension xz.
   
-* YZ
+    * YZ
 
-  Calculate final force in dimension yz.
+      Calculate final force in dimension yz.
   
 ### Radius
 
-Sphere radius used to calculate the wandering direction.
+    Sphere radius used to calculate the wandering direction.
 
 ### FrontDistance
 
-Distance to the sphere.
+    Distance to the sphere.
 
 ### TimeUpdate
 
-Update rate to calculate new direction.
+    Update rate to calculate new direction.
 
 ### RuleWeight
 
-Weight used to compose the final force.
+    Weight used to compose the final force.

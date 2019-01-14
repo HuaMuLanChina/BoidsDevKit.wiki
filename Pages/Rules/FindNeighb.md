@@ -1,19 +1,19 @@
 ## _Summary_
 
-Produce a force toward one of neighbour according to different method.
+   Produce a force toward one of neighbour according to different method.
 
 ## _Parameters_
 
 ### FindNearestMethod
 
-* FindNearest
+    * FindNearest
 
-  Find the most nearest neighbour boid.
+      Find the most nearest neighbour boid.
   
-* FindFront
+    * FindFront
 
-  Find the most nearest neighbour boid.
+      Find the most nearest neighbour boid.
   
 ### RuleWeight
 
-Weight used to compose the final force.
+    Weight used to compose the final force.
