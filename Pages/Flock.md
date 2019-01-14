@@ -4,6 +4,8 @@
 
 ## _Parameters_
 
+   ![Flock](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/Flock/Flock.png)
+   
 ### 1th-ToggleBox,IntField
 
     Toggle for draw the cone shape boid handler.
