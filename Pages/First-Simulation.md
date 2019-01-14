@@ -1,3 +1,5 @@
+## Steps
+
 1. Add a Empty GameObject.
 
 2. Attach BoidsManager to it. 
@@ -31,5 +33,5 @@
    Click Add Boids to see the simulation result.
 
    ![step8](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/First-Simulation/step8.png)
-   
+## FinalResult  
    ![finalresult](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/First-Simulation/finalresult.png)
