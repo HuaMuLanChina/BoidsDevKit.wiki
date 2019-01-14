@@ -35,7 +35,5 @@
     * SBOID
 	
 	  Boid type with 5 frame delayed for rendering. 
-	
 	  Use that 5 frame for smoothing.
-	
 	  Current implimentation is a Cubic smoothing method.

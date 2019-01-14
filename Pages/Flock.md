@@ -30,5 +30,7 @@
 	
     * POOL_TRANS
 	
-	  Flock type which internally generate an array of transform matrixs for effective batch rendering like(GPU instancing);
+	  Flock type which internally generate an array of transform matrixs
+	  
+	  for effective batch rendering like(GPU instancing);
 	
