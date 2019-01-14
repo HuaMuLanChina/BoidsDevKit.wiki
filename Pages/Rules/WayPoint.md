@@ -1,6 +1,6 @@
 ## _Summary_
 
-   Move to WayPoint position.
+   Steer to WayPoint position.
 
 ## _Parameters_
 

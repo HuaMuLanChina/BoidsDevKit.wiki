@@ -16,13 +16,25 @@
 
     Different method for seperation
 
-    * CohesionToAll
+    * Default
 
-      Apply seperation to all flock boids in the simulation grid.
+      Keep seperation with other boids.
   
-    * CohesionToSelfFlock
+    * DistanceWeighted
 
-      Apply seperation to only this flock boids in the simulation grid.
+      Keep seperation with other boids using distance as weight.
+	  
+	  The most nearest boid will produce more powerful seperation force than others.
+	  
+	* Priority
+	
+	  Use PerFlockData Seperation Priority to calculate final seperation force.
+	  
+	  Flock boids with higher priority won't avoid lower priority boids.
+	
+	* DistanceWeightedWithPriority
+	
+	  Version of DistanceWeighted with Seperation Priority in count.
   
 ### RuleWeight
 

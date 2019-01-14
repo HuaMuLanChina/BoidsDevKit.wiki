@@ -12,6 +12,8 @@ Manual
 
 Reference
 
+[Boids Manager](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/BoidsManager)
+
 [Flock](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Flock)
 
 * [GeneralProperties](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/GeneralProperties)
