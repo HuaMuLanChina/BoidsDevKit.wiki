@@ -4,11 +4,11 @@ Content
 
 [Home](https://github.com/HuaMuLanChina/BoidsDevKit/wiki)
 
-* [Concept](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Concept)
+[Concept](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Concept)
 
 Manual
 
-* [First Simulation](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/First-Simulation)
+[First Simulation](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/First-Simulation)
 
 Reference
 

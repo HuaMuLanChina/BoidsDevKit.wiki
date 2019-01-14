@@ -2,7 +2,7 @@
 
    Each different rule will produce different kind of steer force for simulation flocking behavious.
    
-   Current impiment is three different kind of rules.
+   Current implementation is three different kind of different rules.
    
    * WeightedRule
    
