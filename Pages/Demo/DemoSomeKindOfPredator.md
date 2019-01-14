@@ -7,3 +7,7 @@
    Whale will bind with capsule collider. when whale moves, the collider go with whale.
    And all fish boids will avoid whale(the capsule collider). Some kind of Predator script
    is responsible for binding the kit collider to flock boid.
+   
+## _ScreenShot_
+
+   ![ScreenShot](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/Demo/DemoSomeKindOfPredator-ss.png)

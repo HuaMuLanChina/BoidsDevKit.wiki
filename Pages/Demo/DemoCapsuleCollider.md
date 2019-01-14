@@ -1,3 +1,7 @@
 ## _Summary_
 
    DemoCapsuleCollider is the Demo to show how Capsule Collider works and its setup.
+
+## _ScreenShot_
+
+   ![ScreenShot](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/Demo/DemoCapsuleCollider-ss.png)

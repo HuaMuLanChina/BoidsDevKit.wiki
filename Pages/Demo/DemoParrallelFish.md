@@ -8,3 +8,10 @@
    And use multiple flock for simulation. 
    Each flock will spawn a thread for updating itself.
    The Demo is 10.
+   
+   This demo use POOL_TRANS flock type. 
+   All fish is batching rendered using GUP Instancing.
+   
+## _ScreenShot_
+
+   ![ScreenShot](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/Demo/DemoParrallelFish-ss.png)

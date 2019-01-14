@@ -5,3 +5,7 @@
 ## _Hints_
    
    The scene use BindParticle script to bind the simulation boid with Unity particles.
+   
+## _ScreenShot_
+
+   ![ScreenShot](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/Demo/DemoParticles-ss.png)

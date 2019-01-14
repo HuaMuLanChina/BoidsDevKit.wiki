@@ -11,3 +11,6 @@
    Kit Perching Objbect is actually the perching point.
    TagedWMCollider use "Perching" Tag to find Perching point.
    
+## _ScreenShot_
+
+   ![ScreenShot](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/Demo/DemoPerching-ss.png)

@@ -6,3 +6,7 @@
 
    Kit collider must assign with a tag. And that tag must 
    appear in TagedWMCollier ColliderTag.
+   
+## _ScreenShot_
+
+   ![ScreenShot](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/Demo/DemoSphereCollider-ss.png)

@@ -7,3 +7,7 @@
    Seagull Sample script on the camer will bind Seagull prefab to boids.
    And  Seagull perfab use the simulation acceleration to determin which 
    animation should play in blend tree.
+   
+## _ScreenShot_
+
+   ![ScreenShot](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/Demo/DemoSeagullShipWreck-ss.png)
