@@ -14,6 +14,8 @@
 
 ### SimulationScale
 
+    A POOL_TRANS flock property.
+
     The scale for rendering.
 
 ### Name
@@ -50,4 +52,4 @@
 
 ### LSType
 
-    Different Local Space generation method.
+    Different [Local Space](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Local-Space) generation method.
