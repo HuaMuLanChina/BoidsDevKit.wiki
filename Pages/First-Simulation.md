@@ -4,6 +4,8 @@
 
 1. Click OpenEditBoidWindow button.
 
+![OpenEditBoidWindow](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/First-Simulation/step3.png)
+
 1. Click Add A Flock button in BoidsEdit window.
 
 1. Under EnvSetup Panel, Set COSLS(X),ROWS(Y),DEPTHS(Z) to 10,10,10, then click ResizeGrid
