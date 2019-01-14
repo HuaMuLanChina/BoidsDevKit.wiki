@@ -8,40 +8,6 @@
 
 [First Simulation](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/First-Simulation)
 
-* Demo2DCollider
-
-* DemoBanking
-
-* DemoBox3DCollider
-
-* DemoCapsuleCollider
-
-* DemoFish
-
-* DemoParrallelFish
-
-* DemoParrallelFish2
-
-* DemoParticles
-
-* DemoPathFollow
-
-* DemoPerching
-
-* DemoSeagullShipWreck
-
-* DemoSeperationPriority
-
-* DemoSomeKindOfPredator
-
-* DemoSphereCollider
-
-* DemoVectorField
-
-* DemoWandering
-
-* DemoWayPoint
-
 ## Reference
 
 [Boids Manager](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/BoidsManager)
@@ -80,3 +46,39 @@
       * [KitCapsule3DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitCollider)
       * [KitSphere3DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitCollider)
       * [KitPerching](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitPerching)
+
+## Demo
+
+* Demo2DCollider
+
+* DemoBanking
+
+* DemoBox3DCollider
+
+* DemoCapsuleCollider
+
+* DemoFish
+
+* DemoParrallelFish
+
+* DemoParrallelFish2
+
+* DemoParticles
+
+* DemoPathFollow
+
+* DemoPerching
+
+* DemoSeagullShipWreck
+
+* DemoSeperationPriority
+
+* DemoSomeKindOfPredator
+
+* DemoSphereCollider
+
+* DemoVectorField
+
+* DemoWandering
+
+* DemoWayPoint
