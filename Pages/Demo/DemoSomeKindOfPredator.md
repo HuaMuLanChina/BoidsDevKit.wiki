@@ -1,0 +1,9 @@
+## _Summary_
+
+   DemoSomeKindOfPredator try to bind a kit collider to one flock of boids to simulate Predator behivour.
+   
+## _Hints_
+
+   Whale will bind with capsule collider. when whale moves, the collider go with whale.
+   And all fish boids will avoid whale(the capsule collider). Some kind of Predator script
+   is responsible for binding the kit collider to flock boid.

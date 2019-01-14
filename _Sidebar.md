@@ -49,36 +49,36 @@
 
 ## Demo
 
-* Demo2DCollider
+* [Demo2DCollider]
 
-* DemoBanking
+* [DemoBanking]
 
-* DemoBox3DCollider
+* [DemoBox3DCollider]
 
-* DemoCapsuleCollider
+* [DemoCapsuleCollider]
 
-* DemoFish
+* [DemoFish]
 
-* DemoParrallelFish
+* [DemoParrallelFish]
 
-* DemoParrallelFish2
+* [DemoParrallelFish2]
 
-* DemoParticles
+* [DemoParticles]
 
-* DemoPathFollow
+* [DemoPathFollow]
 
-* DemoPerching
+* [DemoPerching]
 
-* DemoSeagullShipWreck
+* [DemoSeagullShipWreck]
 
-* DemoSeperationPriority
+* [DemoSeperationPriority]
 
-* DemoSomeKindOfPredator
+* [DemoSomeKindOfPredator]
 
-* DemoSphereCollider
+* [DemoSphereCollider]
 
-* DemoVectorField
+* [DemoVectorField]
 
-* DemoWandering
+* [DemoWandering]
 
-* DemoWayPoint
+* [DemoWayPoint]
