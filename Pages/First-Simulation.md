@@ -8,6 +8,8 @@
 
 1. Click Add A Flock button in BoidsEdit window.
 
+![OpenEditBoidWindow](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/First-Simulation/step4.png)
+
 1. Under EnvSetup Panel, Set COSLS(X),ROWS(Y),DEPTHS(Z) to 10,10,10, then click ResizeGrid
 
 1. Under Flock GeneralProperties Panel Set Name to  "First Simulation"
