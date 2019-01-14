@@ -27,6 +27,7 @@
    
    ![turnruleparameters](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/First-Simulation/step7.0.png)
    
-8. Run the Unity Editor.Under Emitter Panel, set the Count to 100, MaxSpeed to 1, Direction to (0.1,0.1,0.2). Click Add Boids to see the simulation result.
+8. Run the Unity Editor.Under Emitter Panel, set the Count to 100, MaxSpeed to 1, Direction to (0.1,0.1,0.2). 
+   Click Add Boids to see the simulation result.
 
    ![turnruleparameters](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/First-Simulation/step8.png)
