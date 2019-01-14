@@ -24,11 +24,11 @@ Flock is an abstract collection of boids with same steering behaviour.
 
     Type selector for this flock.
 	
-	* GERNERAL
+* GERNERAL
 	
 	The default flock type.
 	
-	* POOL_TRANS
+* POOL_TRANS
 	
 	Flock type which internally generate an array of transform matrixs for effective batch rendering like(GPU instancing);
 	
