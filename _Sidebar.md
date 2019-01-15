@@ -16,8 +16,6 @@
 <summary>Reference</summary>
 <ul>
 	<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/BoidsManager">Boids Manager</a><br>
-	
-	[//]: # "Flock"
 	<details>
 	<summary>
 	<a href=https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Flock">Flock</a><br>
