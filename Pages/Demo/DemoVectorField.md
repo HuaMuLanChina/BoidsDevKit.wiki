@@ -2,7 +2,7 @@
 
    DemoVectorField Demo for showing how to use vector field.
    
-## _Hint_
+## _Hints_
 
    In order to use vector field rule. Must first load a vector field
    texture3d into a channle of simulation grid in EnvSetup panel. In

@@ -2,7 +2,7 @@
 
    DemoParrallelFish is used to show parrallel computing on cpu.
    
-## _Hint_
+## _Hints_
    
    Use MultiThreading mode in BoidsManager. 
    And use multiple flock for simulation. 
