@@ -26,9 +26,9 @@
 			<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Local-Space">Local Space</a><br>
 		</ul>
 	
-	* [Emitter](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Emitter)
-	* [PerFlockValues](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/PerFlockValues)
-	* [Rule](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Rule)
+	<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Emitter">Emitter</a><br>
+	<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/PerFlockValues">PerFlockValues</a><br>
+	<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Rule">Rule</a><br>
 	  * [WeightedRule](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/WeightedRule)
 		* [Alignment](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Alignment)
 		* [Cohension](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Cohension)
