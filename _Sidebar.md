@@ -12,7 +12,7 @@
 [//]: # "Reference"
 <details>
 <summary>Reference</summary>
-	<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/BoidsManager">Boids Manager</a><br>
+	&nbsp;&nbsp;<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/BoidsManager">Boids Manager</a><br>
 	<details>
 	<summary>
 	<a href=https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Flock">Flock</a><br>
