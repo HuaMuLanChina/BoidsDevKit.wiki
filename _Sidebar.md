@@ -25,32 +25,39 @@
 		<ul>
 			<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Local-Space">Local Space</a><br>
 		</ul>
-	
-	<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Emitter">Emitter</a><br>
-	<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/PerFlockValues">PerFlockValues</a><br>
-	<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Rule">Rule</a><br>
-	  * [WeightedRule](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/WeightedRule)
-		* [Alignment](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Alignment)
-		* [Cohension](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Cohension)
-		* [Seperation](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Seperation)
-		* [WayPoint](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/WayPoint)
-		* [MinSpeed](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/MinSpeed)
-		* [PathFollow](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/PathFollow)
-		* [VectorField](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/VectorField)
-		* [Wandering](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Wandering)
-	  * [WeightedRebelCellRule](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/WeightedRebelCellRule)
-		* [Boundary2D](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Boundary2D)
-		* [Boundary3D](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Boundary3D)
-	  * [WeightedMultiRebelCellRule](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/WeightedMultiRebelCellRule)
-		* [TagedWMCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/TagedWMCollider)
-		  * [KitBox2DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitCollider)
-		  * [KitBox3DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitCollider)
-		  * [KitPoint2DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitCollider)
-		  * [KitCircle2DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitCollider)
-		  * [KitCapsule2DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitCollider)
-		  * [KitCapsule3DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitCollider)
-		  * [KitSphere3DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitCollider)
-		  * [KitPerching](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitPerching)
+		<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Emitter">Emitter</a><br>
+		<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/PerFlockValues">PerFlockValues</a><br>
+		<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Rule">Rule</a><br>
+		<ul>
+		<details>
+		<summary>
+		<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/WeightedRule">WeightedRule</a>
+		</summary>
+		<ul>
+			<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Alignment">Alignment</a><br>
+			<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Cohension">Cohension</a><br>
+			<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Seperation">Seperation</a><br>
+			<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/WayPoint">WayPoint</a><br>
+			<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/MinSpeed">MinSpeed</a><br>
+			<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/PathFollow">PathFollow</a><br>
+			<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/VectorField">VectorField</a><br>
+			<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Wandering">Wandering</a><br>
+		</ul>
+		</details>
+		  * [WeightedRebelCellRule](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/WeightedRebelCellRule)
+			* [Boundary2D](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Boundary2D)
+			* [Boundary3D](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Boundary3D)
+		  * [WeightedMultiRebelCellRule](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/WeightedMultiRebelCellRule)
+			* [TagedWMCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/TagedWMCollider)
+			  * [KitBox2DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitCollider)
+			  * [KitBox3DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitCollider)
+			  * [KitPoint2DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitCollider)
+			  * [KitCircle2DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitCollider)
+			  * [KitCapsule2DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitCollider)
+			  * [KitCapsule3DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitCollider)
+			  * [KitSphere3DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitCollider)
+			  * [KitPerching](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitPerching)
+		</ul>
 	</ul>
 	</details>
 </ul>
