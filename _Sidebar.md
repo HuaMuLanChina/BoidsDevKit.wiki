@@ -14,7 +14,6 @@
 [//]: # "Reference"
 <details>
 <summary>Reference</summary>
-<ul>
 	<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/BoidsManager">Boids Manager</a><br>
 	<details>
 	<summary>
@@ -78,7 +77,6 @@
 		</ul>
 	</ul>
 	</details>
-</ul>
 </details>
 
 [//]: # "Demo"
