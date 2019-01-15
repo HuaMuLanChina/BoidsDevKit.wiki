@@ -20,8 +20,12 @@
 	<summary>
 	<a href=https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Flock">Flock</a><br>
 	</summary>
-	<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/GeneralProperties">GeneralProperties</a><br>
-	<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Local-Space">Local Space</a><br>
+	<ul>
+		<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/GeneralProperties">GeneralProperties</a><br>
+		<ul>
+			<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Local-Space">Local Space</a><br>
+		</ul>
+	</ul>
 	</details>
 	
 	* [Emitter](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Emitter)
