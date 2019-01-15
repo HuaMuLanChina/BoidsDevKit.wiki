@@ -6,6 +6,7 @@
 
 [//]: # ""
 <details>
+<summary></summary>
 
 [Concept](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Concept)
 
