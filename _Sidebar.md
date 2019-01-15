@@ -44,7 +44,6 @@
 				<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Wandering">Wandering</a><br>
 			</ul>
 			</details>
-		
 			<details>
 			<summary>
 			<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/WeightedRebelCellRule">WeightedRebelCellRule</a><br>
@@ -54,7 +53,6 @@
 				<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Boundary3D">Boundary3D</a><br>
 			</ul>
 			</details>
-		
 			<details>
 			<summary>
 			<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/WeightedMultiRebelCellRule">WeightedMultiRebelCellRule</a><br>
