@@ -6,9 +6,9 @@
 <details>
 <summary>Manual</summary>
 
-  [Concept](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Concept)
+	+ [Concept](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Concept)
 
-  [First Simulation](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/First-Simulation)
+	+ [First Simulation](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/First-Simulation)
 
 </details>
 
