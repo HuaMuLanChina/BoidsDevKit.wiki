@@ -21,7 +21,7 @@
 [//]: # "Flock"
 <details>
 <summary>
-[Flock](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Flock)
+<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Flock">Flock</a><br>
 </summary>
 
 * [GeneralProperties](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/GeneralProperties)
