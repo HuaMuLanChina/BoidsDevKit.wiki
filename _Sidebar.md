@@ -2,13 +2,12 @@
 
 [Home](https://github.com/HuaMuLanChina/BoidsDevKit/wiki)
 
-[//]: # "Manual"
+## Manual
+[//]: # ""
 <details>
-<summary>Manual</summary>
-<ul>
+<summary></summary>
 <a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Concept">Concept</a><br>
 <a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/First-Simulation">First Simulation</a><br>
-</ul>
 </details>
 
 [//]: # "Reference"
