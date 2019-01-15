@@ -16,14 +16,16 @@
 <summary>Reference</summary>
 <ul>
 	<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/BoidsManager">Boids Manager</a><br>
+	
 	[//]: # "Flock"
 	<details>
 	<summary>
 	<a href=https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Flock">Flock</a><br>
 	</summary>
-	* [GeneralProperties](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/GeneralProperties)
-	  * [Local Space](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Local-Space)
+	<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/GeneralProperties">GeneralProperties</a><br>
+	<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Local-Space">Local Space</a><br>
 	</details>
+	
 	* [Emitter](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Emitter)
 	* [PerFlockValues](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/PerFlockValues)
 	* [Rule](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Rule)
