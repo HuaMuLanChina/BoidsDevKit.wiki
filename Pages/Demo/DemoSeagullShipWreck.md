@@ -1,6 +1,6 @@
 ## _Summary_
 
-   DemoSeagullShipWreck is an example of simulation of birds flying together.
+   DemoSeagullShipWreck is an example of simulating birds flying together.
    
 ## _Hints_
 
