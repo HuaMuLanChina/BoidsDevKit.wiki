@@ -20,14 +20,11 @@
 	<summary>
 	+<a href=https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Flock">Flock</a><br>
 	</summary>
-	<ul>
-		<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/GeneralProperties">GeneralProperties</a><br>
-		<ul>
-			<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Local-Space">Local Space</a><br>
-		</ul>
-		<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Emitter">Emitter</a><br>
-		<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/PerFlockValues">PerFlockValues</a><br>
-		<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Rule">Rule</a><br>
+		--<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/GeneralProperties">GeneralProperties</a><br>
+		---<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Local-Space">Local Space</a><br>
+		--<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Emitter">Emitter</a><br>
+		--<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/PerFlockValues">PerFlockValues</a><br>
+		--<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Rule">Rule</a><br>
 		<ul>
 			<details>
 			<summary>
@@ -76,7 +73,6 @@
 			</ul>
 			</details>
 		</ul>
-	</ul>
 	</details>
 </details>
 
