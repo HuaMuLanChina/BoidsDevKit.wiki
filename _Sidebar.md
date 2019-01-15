@@ -5,10 +5,8 @@
 [//]: # "Manual"
 <details>
 <summary>Manual</summary>
-<ul>
 <a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Concept">Concept</a><br>
 <a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/First-Simulation">First Simulation</a><br>
-</ul>
 </details>
 
 [//]: # "Reference"
