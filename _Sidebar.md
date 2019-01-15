@@ -3,16 +3,18 @@
 [Home](https://github.com/HuaMuLanChina/BoidsDevKit/wiki)
 
 ## Manual
-[//]: # ""
+[//]: # "+"
 <details>
-<summary></summary>
+<summary>+</summary>
 <a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Concept">Concept</a><br>
 <a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/First-Simulation">First Simulation</a><br>
 </details>
 
-[//]: # "Reference"
+## Reference
+
+[//]: # "+"
 <details>
-<summary>Reference</summary>
+<summary>+</summary>
 	<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/BoidsManager">Boids Manager</a><br>
 	<details>
 	<summary>
@@ -78,9 +80,11 @@
 	</details>
 </details>
 
-[//]: # "Demo"
+## Demo
+
+[//]: # "+"
 <details>
-<summary>Demo</summary>
+<summary>+</summary>
 <ul>
 [Demo2DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Demo2DCollider)
 [DemoBanking](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/DemoBanking)
