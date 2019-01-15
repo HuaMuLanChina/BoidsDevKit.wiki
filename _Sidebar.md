@@ -12,7 +12,9 @@
 
 </details>
 
-## Reference
+[//]: # "Reference"
+<details>
+<summary>Manual</summary>
 
 [Boids Manager](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/BoidsManager)
 
@@ -50,6 +52,7 @@
       * [KitCapsule3DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitCollider)
       * [KitSphere3DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitCollider)
       * [KitPerching](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitPerching)
+</details>
 
 [//]: # "Demo"
 <details>
