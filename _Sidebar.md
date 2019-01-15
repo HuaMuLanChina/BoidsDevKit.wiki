@@ -2,9 +2,7 @@
 
 [Home](https://github.com/HuaMuLanChina/BoidsDevKit/wiki)
 
-## Manual
-
-[//]: # ""
+[//]: # "Manual"
 <details>
 <summary></summary>
 
