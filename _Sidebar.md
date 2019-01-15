@@ -59,11 +59,6 @@
 </details>
 
 ## Demo
-
-[//]: # ""
-<details>
-<summary></summary>
-
 [Demo2DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Demo2DCollider)
 
 [DemoBanking](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/DemoBanking)
@@ -97,5 +92,3 @@
 [DemoWandering](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/DemoWandering)
 
 [DemoWayPoint](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/DemoWayPoint)
-
-</details>
