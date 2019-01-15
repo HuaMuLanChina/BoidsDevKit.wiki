@@ -6,7 +6,7 @@
 <details>
 <summary>Manual</summary>
 
-<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Concept">Concept</a><br>[Concept]
+<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Concept">Concept</a><br>
 
 <a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/First-Simulation">First Simulation</a><br>
 
