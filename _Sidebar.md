@@ -19,10 +19,10 @@
 [Boids Manager](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/BoidsManager)
 
 [//]: # "Flock"
+<details>
 <summary>
 [Flock](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Flock)
 </summary>
-<details>
 
 * [GeneralProperties](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/GeneralProperties)
 
