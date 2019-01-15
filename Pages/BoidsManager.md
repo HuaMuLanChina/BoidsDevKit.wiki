@@ -25,6 +25,10 @@
 	
 	Image file didn't contains simulation parameters, but simulation result.
 	
+### mAutoLoadImageOnStart
+
+	Auto load simulation image when scene start.
+	
 ### SaveSimulationImage
 
     Save current running simulation into a image file.
