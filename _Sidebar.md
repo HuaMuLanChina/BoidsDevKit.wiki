@@ -4,7 +4,7 @@
 
 [//]: # "Manual"
 <details>
-<summary></summary>
+<summary>Manual</summary>
 
   [Concept](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Concept)
 
