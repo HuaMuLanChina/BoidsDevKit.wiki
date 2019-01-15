@@ -5,7 +5,7 @@
 ### _Grid Cell Number_
 
     The simulation grid dimension which can be checked in EnvSetup panel.
-	GridCellNumber = width*height*depth.
+	GridCellNumber = COLS*ROWS*DEPTHS.
 	Too many grid number will slow down the simulation.
 	
 ### _Number Of Boids In One Grid Cell_
@@ -13,6 +13,7 @@
 	Too many boids in one grid cell will slow down the simulation.
 	Dev kit update each grid cell individually.
 	Too many boids in one grid will make the simulation inefficent.
+	Make a good CELL_SIZE in EnvSetup panel.
 	
 ### _MultiThreading_
 
