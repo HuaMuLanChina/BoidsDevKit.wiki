@@ -22,11 +22,14 @@
 <summary>
 [Flock](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Flock)
 </summary>
+<details>
 
 * [GeneralProperties](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/GeneralProperties)
 
   * [Local Space](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Local-Space)
- 
+  
+</details>
+
 * [Emitter](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Emitter)
  
 * [PerFlockValues](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/PerFlockValues)
