@@ -6,9 +6,9 @@
 <details>
 <summary>Manual</summary>
 
-	+ [Concept](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Concept)
+[Concept](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Concept)
 
-	+ [First Simulation](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/First-Simulation)
+[First Simulation](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/First-Simulation)
 
 </details>
 
@@ -18,7 +18,10 @@
 
 [Boids Manager](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/BoidsManager)
 
+[//]: # "Flock"
+<summary>
 [Flock](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Flock)
+</summary>
 
 * [GeneralProperties](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/GeneralProperties)
 
