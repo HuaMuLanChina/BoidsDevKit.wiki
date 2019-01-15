@@ -5,7 +5,7 @@
 ## Manual
 [//]: # "+"
 <details>
-<summary>+</summary>
+<summary></summary>
 -<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Concept">Concept</a><br>
 -<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/First-Simulation">First Simulation</a><br>
 </details>
@@ -14,21 +14,20 @@
 
 [//]: # "+"
 <details>
-<summary>+</summary>
+<summary></summary>
 	-<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/BoidsManager">Boids Manager</a><br>
 	<details>
 	<summary>
-	+<a href=https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Flock">Flock</a><br>
+	<a href=https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Flock">Flock</a><br>
 	</summary>
 		--<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/GeneralProperties">GeneralProperties</a><br>
 		---<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Local-Space">Local Space</a><br>
 		--<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Emitter">Emitter</a><br>
 		--<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/PerFlockValues">PerFlockValues</a><br>
 		--<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Rule">Rule</a><br>
-		<ul>
 			<details>
 			<summary>
-			+<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/WeightedRule">WeightedRule</a>
+			<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/WeightedRule">WeightedRule</a>
 			</summary>
 			<ul>
 				<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Alignment">Alignment</a><br>
@@ -43,7 +42,7 @@
 			</details>
 			<details>
 			<summary>
-			+<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/WeightedRebelCellRule">WeightedRebelCellRule</a><br>
+			<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/WeightedRebelCellRule">WeightedRebelCellRule</a><br>
 			</summary>
 			<ul>
 				<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Boundary2D">Boundary2D</a><br>
@@ -52,7 +51,7 @@
 			</details>
 			<details>
 			<summary>
-			+<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/WeightedMultiRebelCellRule">WeightedMultiRebelCellRule</a><br>
+			<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/WeightedMultiRebelCellRule">WeightedMultiRebelCellRule</a><br>
 			</summary>
 			<ul>
 				<details>
@@ -72,15 +71,14 @@
 				</details>
 			</ul>
 			</details>
-		</ul>
 	</details>
 </details>
 
 ## Demo
 
-[//]: # "+"
+[//]: # ""
 <details>
-<summary>+</summary>
+<summary></summary>
 
 [Demo2DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Demo2DCollider)
 [DemoBanking](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/DemoBanking)
