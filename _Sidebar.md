@@ -51,11 +51,9 @@
       * [KitSphere3DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitCollider)
       * [KitPerching](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitPerching)
 
-## Demo
-
-[//]: # ""
+[//]: # "Demo"
 <details>
-<summary></summary>
+<summary>Demo</summary>
 
 * [Demo2DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Demo2DCollider)
 
