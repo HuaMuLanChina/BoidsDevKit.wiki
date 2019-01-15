@@ -25,8 +25,6 @@
 		<ul>
 			<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Local-Space">Local Space</a><br>
 		</ul>
-	</ul>
-	</details>
 	
 	* [Emitter](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Emitter)
 	* [PerFlockValues](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/PerFlockValues)
@@ -53,6 +51,8 @@
 		  * [KitCapsule3DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitCollider)
 		  * [KitSphere3DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitCollider)
 		  * [KitPerching](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitPerching)
+	</ul>
+	</details>
 </ul>
 </details>
 
