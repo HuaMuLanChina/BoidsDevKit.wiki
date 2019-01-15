@@ -4,8 +4,8 @@
    
 ### _CreateSimulationImage_
 	
-	Use CreateAssetMenu "Assets/CreateBoidsDevKit/Create" to create SimulationImage field.
-	Assign the file to BoidsManager's M Image File.
+	Use CreateAssetMenu "Assets/CreateBoidsDevKit/Create" to create SimulationImage file.
+	Assign the file to BoidsManager's M Image field.
 	
 ### _SaveSimulationImage_
 
