@@ -6,9 +6,9 @@
 <details>
 <summary>Manual</summary>
 
-[Concept](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Concept)
+<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Concept">Concept</a><br>[Concept]
 
-[First Simulation](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/First-Simulation)
+<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/First-Simulation">First Simulation</a><br>
 
 </details>
 
@@ -21,7 +21,7 @@
 [//]: # "Flock"
 <details>
 <summary>
-<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Flock">Flock</a><br>
+<a href=https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Flock">Flock</a><br>
 </summary>
 
 * [GeneralProperties](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/GeneralProperties)
