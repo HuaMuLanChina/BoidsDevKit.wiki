@@ -3,8 +3,8 @@
 ## Manual
 [Concept](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Concept)  
 [First Simulation](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/First-Simulation)
-[LoadAndSaveSimulationImage](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/LoadAndSaveSimulationImage)
 [LoadAndSaveSimulationParams](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/LoadAndSaveSimulationParams)
+[LoadAndSaveSimulationImage](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/LoadAndSaveSimulationImage)
 [MultiThreading](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/MultiThreading)
 [PerformanceTurnning](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/PerformanceTurnning)
 ## Reference
