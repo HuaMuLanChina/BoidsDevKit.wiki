@@ -14,7 +14,7 @@
 
 [//]: # "Reference"
 <details>
-<summary>Manual</summary>
+<summary>Reference</summary>
 
 [Boids Manager](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/BoidsManager)
 
