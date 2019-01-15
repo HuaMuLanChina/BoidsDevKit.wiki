@@ -13,10 +13,9 @@
 <details>
 <summary></summary>
 	<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/BoidsManager">Boids Manager</a><br>
-	<details>
 	<a href=https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Flock">Flock</a><br>
-	<summary>
-	</summary>
+	<details>
+	<summary>+</summary>
 		--<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/GeneralProperties">GeneralProperties</a><br>
 		---<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Local-Space">Local Space</a><br>
 		--<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Emitter">Emitter</a><br>
