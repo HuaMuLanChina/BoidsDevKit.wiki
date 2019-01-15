@@ -22,9 +22,8 @@
 		--<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/PerFlockValues">PerFlockValues</a><br>
 		--<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Rule">Rule</a><br>
 			<details>
-			---<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/WeightedRule">WeightedRule</a>
-			<summary>
-			</summary>
+			---<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/WeightedRule">WeightedRule</a><br>
+			<summary>++</summary>
 			----<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Alignment">Alignment</a><br>
 			----<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Cohension">Cohension</a><br>
 			----<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Seperation">Seperation</a><br>
@@ -36,19 +35,16 @@
 			</details>
 			<details>
 			---<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/WeightedRebelCellRule">WeightedRebelCellRule</a><br>
-			<summary>
-			</summary>
+			<summary>++</summary>
 			----<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Boundary2D">Boundary2D</a><br>
 			----<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Boundary3D">Boundary3D</a><br>
 			</details>
 			<details>
 			---<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/WeightedMultiRebelCellRule">WeightedMultiRebelCellRule</a><br>
-			<summary>
-			</summary>
+			<summary>++</summary>
 				<details>
 				----<a href"https://github.com/HuaMuLanChina/BoidsDevKit/wiki/TagedWMCollider">TagedWMCollider</a><br>
-				<summary>
-				</summary>
+				<summary>+++</summary>
 				-----<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitCollider">KitBox2DCollider</a><br>
 				-----<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitCollider">KitBox3DCollider</a><br>
 				-----<a href="https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitCollider">KitPoint2DCollider</a><br>
