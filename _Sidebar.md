@@ -9,6 +9,7 @@
 [PerformanceTurnning](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/PerformanceTurnning)
 ## Reference
 [Boids Manager](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/BoidsManager)  
+[EnvSetup](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/EnvSetup)  
 [Flock](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Flock)  
 -[GeneralProperties](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/GeneralProperties)  
 --[Local Space](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Local-Space)  
