@@ -18,6 +18,7 @@
   
 * Load Into Grid
 
+  ![EnvSetup](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/EnvSetup.png)
   use channel index and texture3d selection field above to load a vector field(texture3d) into the Grid.
   
   Channel index can be used in the vector field rule to determin which vector field will be used.
