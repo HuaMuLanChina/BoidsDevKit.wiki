@@ -18,9 +18,14 @@
 
     The scale for rendering.
 
-### Name
+### Name(ID)
 
     The name of the flock.
+	
+	ID is the runtime unqiue identifier. 
+	With this ID in FlockPool to find a refer to a flock instance.
+	Editor time ID and runtime ID not the same one. 
+	Get the runtime ID when use FlockPool.
 
 ### NeighbRadius
 
