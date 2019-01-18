@@ -1,4 +1,4 @@
-# Welcome to the BoidsDevKit wiki!
+# Welcome to BoidsDevKit wiki!
 
   ![Home](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/Home.png)
 
