@@ -2,9 +2,9 @@
 
 1. Inherit from one of the basic rule class, like WeightedRule.
 
-	public class Constant : WeightedRule
-	{
-	}
+		public class Constant : WeightedRule
+		{
+		}
 	
 2. provide the essential enum for the new rule RuleTypesEM , ForceTypesEM
    RuleTypes.cs
