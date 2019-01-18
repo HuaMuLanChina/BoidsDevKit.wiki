@@ -7,6 +7,7 @@
 		}
 	
 2. provide the essential enum for the new rule RuleTypesEM , ForceTypesEM
+
    RuleTypes.cs
    
 		public enum RuleTypesEM
@@ -26,6 +27,7 @@
 			....
 		}
 3. provide a serialization class obj for the new rule.
+
    RuleSPs.cs
 	
 		[System.Serializable]
@@ -80,7 +82,7 @@
 			.....
 		}
 	
-4. Fill all abstract member
+4. Fill all abstract member.
 
 		public
 		class Constant : WeightedRule
@@ -104,7 +106,8 @@
 			}
 		}
 	
-   Feed factory creation partern
+   Feed factory creation partern.
+   
    RuleFactory.cs
    
 		public
