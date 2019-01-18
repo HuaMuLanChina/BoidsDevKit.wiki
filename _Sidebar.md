@@ -40,7 +40,7 @@
 ----<a href="">[KitSphere3DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitCollider)  
 ----<a href="">[KitPerching](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/KitPerching)  
 ## Developer Page
-[The idea](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Theidea)  
+[The idea](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/The-idea)  
 [Adding a rule](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Adding-a-rule)  
 ## Demo
 [Demo2DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Demo2DCollider)  
