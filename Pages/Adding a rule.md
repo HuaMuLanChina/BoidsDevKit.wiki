@@ -2,9 +2,8 @@
 
 1. Inherit from one of the basic rule class, like WeightedRule.
 
-	public
-    class Constant : WeightedRule
-    {
+	public class Constant : WeightedRule
+	{
 	}
 	
 2. provide the essential enum for the new rule RuleTypesEM , ForceTypesEM
@@ -29,7 +28,7 @@
 3. provide a serialization class obj for the new rule.
    RuleSPs.cs
 	
-	\[System.Serializable\]
+	[System.Serializable]
     public class ConstantParam : RuleParam
     {
 		public Vector3 Force;
