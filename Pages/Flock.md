@@ -57,3 +57,8 @@ Calculate the force factor base on rule attached to this flock.
 * `UpdateBoidPosition()`
 
 Update the boid postion, direction, acceleration...etc based on result calculated by `UpdateBoidAccordingToRules()`
+
+
+There are also PerIDInstanceClassBase,PerIDInstanceValueBase,PerIDInstanceInterfaceBase
+used for store per flock data.  
+They can be referred in rule calculation or somewhere.
