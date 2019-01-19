@@ -15,5 +15,5 @@
    
 ## _VideoLink_
 
-[bilibili](https://www.bilibili.com/video/av35041909/?p=9)
+[bilibili]
 [youtobe]
