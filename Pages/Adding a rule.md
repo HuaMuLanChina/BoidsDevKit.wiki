@@ -97,7 +97,7 @@
 
 			protected override Vector3 Accumulate(IBoidCellUnit boid)
 			{
-				return mForce;
+				return mForce;// the force factor returned by this rule
 			}
 
 			public static IWeightedRule Create(ConstantParam RP)
