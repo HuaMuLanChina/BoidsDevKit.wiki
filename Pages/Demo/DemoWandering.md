@@ -6,3 +6,8 @@
 
    ![ScreenShot](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/Demo/DemoWandering-ss.png)
    
+## _VideoLink_
+
+[bilibili]
+[youtobe]
+   
