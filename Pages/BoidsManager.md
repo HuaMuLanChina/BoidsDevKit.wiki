@@ -61,9 +61,11 @@ BoidsManager script is the main simulation system.
 BoidsManager.cs
 
 Each BoidsManager is an individual Simulation instance.  
-Each simulation instance contains a fixed spatial grid(`ISpatialGrid3D` instance) and a list of flock(`IFlockList` instance).
+Each simulation instance contains a fixed spatial grid(`ISpatialGrid3D` instance) and a list of flock(`IFlockList` instance).  
 Params is the runtime parameter for simulation.  
 mXmlString is the xml string for Params to Survive unity's serialization.  
 BoidsManager will build the simulation system in `Awake` call.  
-Start the first `IDirty Sync()` stage in `Start` call.  
-Run the simulation in `FixedUpdate`
+Start the first `IDirty Sync()` stage to obtain some unity scene data to simulation system in `Start` call.  
+Run the simulation in `FixedUpdate` call.  
+All gizmo drawing function also coded in BoidsManager.  
+Change the SimulationType will rebuild the whole system.  
