@@ -12,4 +12,4 @@
    
    Each RebelCell force(force type of KitColliders) start with its KitCollider name as an identifier.
    
-   ![ForceDebugInfo](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/DevPage/forceDebugInfo.png)
+![ForceDebugInfo](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/DevPage/forceDebugInfo.png)

@@ -24,7 +24,7 @@
 
 	Display each rule simulation information.
 	
-	![BoidsMonitor](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/DevPage/BoidsMonitor.png)
+![BoidsMonitor](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/DevPage/BoidsMonitor.png)
 	
 ## _Developer View_
 
