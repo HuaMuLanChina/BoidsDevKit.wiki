@@ -18,6 +18,7 @@
 -[PerFlockValues](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/PerFlockValues)  
 -[Rule](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Rule)  
 --[WeightedRule](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/WeightedRule)  
+---[Constant](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Constant)  
 ---[Alignment](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Alignment)  
 ---[Cohension](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Cohension)  
 ---[Seperation](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Seperation)  
