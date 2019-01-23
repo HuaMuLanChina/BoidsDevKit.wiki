@@ -8,6 +8,7 @@
 [MultiThreading](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/MultiThreading)  
 [PerformanceTurnning](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/PerformanceTurnning)  
 [SpecialFolder](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/SpecialFolder)  
+[BoidsEditWindow](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/BoidsEditWindow)  
 ## Reference
 [Boids Manager](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/BoidsManager)  
 [EnvSetup](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/EnvSetup)  

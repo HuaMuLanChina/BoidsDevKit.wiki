@@ -1,15 +1,19 @@
 ## _Summary_
 
    Dev kit provid two different ways of using MultiThreading.
+   
+### _Single Simulation Instance - SingleThreading_
 
-### _Single Simulation Instance-MultiThreading_
+	Simulation run in Unity main thread.
+
+### _Single Simulation Instance - MultiThreading_
 
     If only one BoidsManager work in scene,
 	Change BoidsManager simulation type to MultiThreading.
 	Each flock will spawn a thread.
 	DemoParrallelFish shows the case.
 
-### _Multiple Simulation Instance-AtomicMultiThreading_
+### _Multiple Simulation Instance - AtomicMultiThreading_
 
     If more than one BoidsManager work in scene,
 	Change BoidsManager simulation type to AtomicMultiThreading.
