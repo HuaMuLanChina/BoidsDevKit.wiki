@@ -28,4 +28,4 @@
 	
 ## _Developer View_
 
-All code is in BoidsMoninitorWindow.cs
+All code is in BoidsMonitorWindow.cs

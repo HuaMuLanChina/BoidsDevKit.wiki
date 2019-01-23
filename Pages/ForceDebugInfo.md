@@ -13,3 +13,7 @@
    Each RebelCell force(force type of KitColliders) start with its KitCollider name as an identifier.
    
 ![ForceDebugInfo](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/DevPage/forceDebugInfo.png)
+
+## _Developer View_
+
+All ui code is in ForceDebugInfoWindow.cs

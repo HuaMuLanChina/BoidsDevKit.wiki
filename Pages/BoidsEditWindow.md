@@ -15,4 +15,4 @@
 	
 ## _Developer View_
 
-All code is in BoidsManagerWindow.cs
+All code is in BoidsEditWindow.cs
