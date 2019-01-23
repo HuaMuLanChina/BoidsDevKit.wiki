@@ -11,6 +11,8 @@
 
 	Flock is the main working panel of each simulation flock.
 	
+	![BoidsEdit](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/DevPage/BoidsEdit.png)
+	
 ## _Developer View_
 
 All code is in BoidsManagerWindow.cs

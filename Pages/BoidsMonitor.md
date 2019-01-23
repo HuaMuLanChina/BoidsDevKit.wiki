@@ -24,6 +24,8 @@
 
 	Display each rule simulation information.
 	
+	![BoidsMonitor](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/DevPage/BoidsMonitor.png)
+	
 ## _Developer View_
 
 All code is in BoidsMoninitorWindow.cs
