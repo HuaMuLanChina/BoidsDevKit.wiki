@@ -2,10 +2,10 @@
    
    BoidsEdit window is the main way of turnning simulation parameter.
    
-### _EnvSetup_
+### _[EnvSetup](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/EnvSetup)_
 
-    [EnvSetup](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/EnvSetup) is the main working panel of simulation grid.
+    EnvSetup is the main working panel of simulation grid.
 
-### _Flock_
+### _[Flock](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Flock)_
 
-	[Flock](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Flock) is the main working panel of each simulation flock.
+	Flock is the main working panel of each simulation flock.
