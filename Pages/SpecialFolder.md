@@ -11,4 +11,4 @@
 	
 ### _Boids/SimulationImage_
 
-    Dev kit folder for store simulation image file.
+    Dev kit default folder for store simulation image file.

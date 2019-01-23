@@ -54,9 +54,13 @@ In this way, flock can have interaction with each other.
 
 Calculate the force factor base on rule attached to this flock.
 
-* `UpdateBoidPosition()`
+* `UpdateSteering()`
 
-Update the boid postion, direction, acceleration...etc based on result calculated by `UpdateBoidAccordingToRules()`
+Update the boid postion, direction, acceleration...etc based on result calculated by `UpdateBoidAccordingToRules()`. Only update simulation data in this process.
+
+* `UpdateBoidPosition(float t)`
+
+Update the boid visual info based on result calculated by `UpdateSteering()`. Visual info like mVisualPosition is only used for rendering.
 
 
 There are also PerIDInstanceClassBase,PerIDInstanceValueBase,PerIDInstanceInterfaceBase

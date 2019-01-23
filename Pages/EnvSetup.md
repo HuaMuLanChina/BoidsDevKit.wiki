@@ -6,7 +6,7 @@
 
 * COLS(X),ROWS(Y),DEPTHS(Z),CELL_SIZE
 
-  The parameter 3 dimension of the simulation grid.
+  3 dimension of the simulation grid.
   
 * ResizeGrid
 

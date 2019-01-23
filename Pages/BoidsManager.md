@@ -67,5 +67,7 @@ mXmlString is the xml string for Params to Survive unity's serialization.
 BoidsManager will build the simulation system in `Awake` call.  
 Start the first `IDirty Sync()` stage to obtain some unity scene data to simulation system in `Start` call.  
 Run the simulation in `FixedUpdate` call.  
+Calculate the visual rendering data in `Update`.
+(Most of time I update my binding Unity object in `LateUpdate` call.)
 All gizmo drawing function also coded in BoidsManager.  
 Change the SimulationType will rebuild the whole system.  
