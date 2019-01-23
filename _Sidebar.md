@@ -45,6 +45,8 @@
 [The idea](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/The-idea)  
 [Adding a rule](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Adding-a-rule)  
 [Serialization](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Serialization)  
+[BoidsMonitor](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/BoidsMonitor)  
+[ForceDebugInfo](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/ForceDebugInfo)  
 ## Demo
 [Demo2DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Demo2DCollider)  
 [DemoBanking](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/DemoBanking)  
