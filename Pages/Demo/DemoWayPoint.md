@@ -4,7 +4,7 @@
    
 ## _Hints_
 
-   Click in the view to set the WayPoint(Red point on uv plane) position.
+   Move mouse in the view to set WayPoint(Red point on uv plane) position.
    
 ## _ScreenShot_
 
