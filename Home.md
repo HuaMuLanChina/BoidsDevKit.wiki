@@ -1,6 +1,6 @@
 # Welcome to BoidsDevKit wiki!
 
-  <div align=center>![BoidsDevKitLarge](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/BoidsDevKitLarge.png)</div>
+  ![BoidsDevKitGitHub](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/BoidsDevKitGitHub.png)
   
   ![Home](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/Home.png)
   
