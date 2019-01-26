@@ -126,7 +126,7 @@
 
 5. Provide UI for this rule
 
-   BoidsManagerWindow.cs
+   BoidsEditWindow.cs
    
 		private void DrawConstant(Constant rule ,ConstantParam TP)
 		{

@@ -44,6 +44,7 @@
 ## Developer Page
 [The idea](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/The-idea)  
 [Adding a rule](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Adding-a-rule)  
+[Adding a new boid type](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Adding-a-new-boid-type)  
 [Serialization](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Serialization)  
 [BoidsMonitor](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/BoidsMonitor)  
 [ForceDebugInfo](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/ForceDebugInfo)  
