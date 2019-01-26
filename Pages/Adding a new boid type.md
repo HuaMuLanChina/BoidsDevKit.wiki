@@ -65,8 +65,8 @@
 			}
 		}
 	
-5. Add serialize field in EmitterParam if this new type new something to serialize.
+5. Add serialize field in EmitterParam if this new type need something to serialize.
 
-6. Provid UI interface in `DrawEmitter(Emitter Emitter, EmitterParam EP)`
+6. Provid UI interface in `DrawEmitter(Emitter Emitter, EmitterParam EP)`.
 	
 	BoidsEditWindow.cs
