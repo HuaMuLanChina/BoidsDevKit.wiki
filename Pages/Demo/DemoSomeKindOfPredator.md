@@ -11,3 +11,8 @@
 ## _ScreenShot_
 
    ![ScreenShot](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/Demo/DemoSomeKindOfPredator-ss.png)
+   
+## _VideoLink_
+
+[bilibili]
+[youtobe](https://www.youtube.com/watch?v=tg-4XgM0HGc)

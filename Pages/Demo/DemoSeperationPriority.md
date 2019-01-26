@@ -16,3 +16,8 @@
 ## _ScreenShot_
 
    ![ScreenShot](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/Demo/DemoSeperationPriority-ss.png)
+   
+## _VideoLink_
+
+[bilibili]
+[youtobe](https://www.youtube.com/watch?v=e4XR3Mya4Pk)
