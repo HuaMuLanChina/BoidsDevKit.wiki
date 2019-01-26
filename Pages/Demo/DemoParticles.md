@@ -6,6 +6,8 @@
    
    The scene use BindParticle script to bind the simulation boid with Unity particles.
    
+   There is a Swimming Like Motion script to control SPEED_LIMIT to simulate a swimming like motion.
+   
 ## _ScreenShot_
 
    ![ScreenShot](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/Demo/DemoParticles-ss.png)

@@ -12,7 +12,7 @@
    This demo use POOL_TRANS flock type. All fish is batching rendered using GUP Instancing.
    Fish Sample script read a fish mesh with vertex animation and FishVA materail to 
    use gup instancing rendering method.  Material use gup instancing should turn on
-   enable instancing on newer version of unity.
+   enable instancing if available.
    
 ## _ScreenShot_
 

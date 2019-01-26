@@ -10,7 +10,7 @@
    The Demo is 10.
    
    This demo use POOL_TRANS flock type. 
-   All fish is batching rendered using GUP Instancing.
+   All fish is rendered using GUP Instancing.
    
 ## _ScreenShot_
 
