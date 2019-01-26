@@ -58,6 +58,7 @@
 [DemoParticles](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/DemoParticles)  
 [DemoPathFollow](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/DemoPathFollow)  
 [DemoPerching](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/DemoPerching)  
+[DemoSBOID](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/DemoSBOID)  
 [DemoSeagullShipWreck](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/DemoSeagullShipWreck)  
 [DemoSeperationPriority](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/DemoSeperationPriority)  
 [DemoSomeKindOfPredator](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/DemoSomeKindOfPredator)  
