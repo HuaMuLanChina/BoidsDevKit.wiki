@@ -11,7 +11,7 @@
    
 ## _ScreenShot_
 
-   ![ScreenShot](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/Demo/DemoSomeKindOfPredator-ss.png)
+   ![ScreenShot](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/Demo/DemoSBOID.png)
    
 ## _VideoLink_
 
