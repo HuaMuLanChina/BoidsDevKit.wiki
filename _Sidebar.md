@@ -25,6 +25,7 @@
 ---[Seperation](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Seperation)  
 ---[WayPoint](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/WayPoint)  
 ---[MinSpeed](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/MinSpeed)  
+---[FindNeighb](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/FindNeighb)  
 ---[PathFollow](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/PathFollow)  
 ---[VectorField](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/VectorField)  
 ---[Wandering](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Wandering)  
