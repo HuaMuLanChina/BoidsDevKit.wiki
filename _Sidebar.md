@@ -1,6 +1,6 @@
 # Content
 [Home](https://github.com/HuaMuLanChina/BoidsDevKit/wiki)  
-[Change Log](https://github.com/HuaMuLanChina/BoidsDevKit/Change-Log)
+[Change Log](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Change-Log)  
 ## Manual
 [Concept](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Concept)  
 [First Simulation](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/First-Simulation)  
