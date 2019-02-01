@@ -52,6 +52,7 @@
 [BoidsMonitor](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/BoidsMonitor)  
 [ForceDebugInfo](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/ForceDebugInfo)  
 ## Demo
+[Demo](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Demo)  
 [Demo2DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Demo2DCollider)  
 [DemoBanking](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/DemoBanking)  
 [DemoBox3DCollider](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/DemoBox3DCollider)  
