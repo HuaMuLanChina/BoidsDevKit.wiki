@@ -147,8 +147,8 @@
 			}
 			switch (rule.RuleType)
 			{
-				case RuleTypesEM.Test:
-					DrawTest((Test)rule, (ConstantParam)RP);
+				case RuleTypesEM.Constant:
+					DrawConstant((Constant)rule, (ConstantParam)RP);
 					break;
 					......
 			}
