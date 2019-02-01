@@ -10,7 +10,7 @@
   [Unity 2017 PC Build](http://www.rebel-union.com/File/Boids2107.3.1f1Build.rar)  
   [Unity 2018 PC Build](http://www.rebel-union.com/File/Demo2018.3.0b12Build.rar)  
   [Android APK(device need to support GPU instancing)](http://www.rebel-union.com/File/demo.apk)  
-  [Android APK Performance Optimise Test APK(simulation 1075 fishes Fixed Timestep=0.05)](http://www.rebel-union.com/File/FpsOptimised1000Fish.apk)  
+  [Android APK Performance Optimised Test APK(simulation 1075 fishes Fixed Timestep=0.05)](http://www.rebel-union.com/File/FpsOptimised1000Fish.apk)  
   [Developer Release Page](http://www.rebel-union.com/node/47)
   
 ## _ScreenShot_
