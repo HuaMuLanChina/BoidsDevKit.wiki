@@ -10,4 +10,4 @@ OS: Windows 10
 Rules: Alignment,Cohesion,Separation,Boundary3D,TagedWMCOllider(3 CapsuleCollider)  
 Flock: 10 Threaded flock.  
 Unity 5.5.4p4 Editor 5000 boids FPS at least 60+ average 100+ max 200+  
-MI 5 android 1000 boids at average 20 FPS. Optimised 60FPS.
+MI 5 android 1000 boids at average 20 FPS. Optimised 60 FPS.
