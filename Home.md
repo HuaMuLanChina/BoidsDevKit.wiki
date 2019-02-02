@@ -1,8 +1,8 @@
 # Welcome to BoidsDevKit wiki!
 
   ![BoidsDevKitGitHub](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/BoidsDevKitGitHub.png)
-  
-  *BoidsDevKit* is a toolset for simulating flock behaviour in Unity.
+
+  *[BoidsDevKit](https://www.assetstore.unity3d.com/#!/content/137916#)* is a toolset for simulating flock behaviour in Unity.  
   
   [bilibili video list](https://www.bilibili.com/video/av35041909/)  
   [youtobe video list](https://www.youtube.com/watch?v=mIUsoG1EIbc&amp;list=PL6c3gxdY9taYpMt7VkKEgQIEvGBFWZNHC)  
