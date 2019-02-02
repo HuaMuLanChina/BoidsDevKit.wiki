@@ -4,6 +4,7 @@
 
   *[BoidsDevKit](https://www.assetstore.unity3d.com/#!/content/137916#)* is a toolset for simulating flock behaviour in Unity.  
   
+  [AssetStore](https://assetstore.unity.com/packages/tools/ai/boidsdevkit-137916)  
   [bilibili video list](https://www.bilibili.com/video/av35041909/)  
   [youtobe video list](https://www.youtube.com/watch?v=mIUsoG1EIbc&amp;list=PL6c3gxdY9taYpMt7VkKEgQIEvGBFWZNHC)  
   [Unity 5.54 PC Build](http://www.rebel-union.com/File/Demo5.5.4p4Build.rar)  
