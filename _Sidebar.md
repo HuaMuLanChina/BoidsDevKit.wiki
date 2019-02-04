@@ -7,6 +7,7 @@
 ## Manual
 [Concept](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Concept)  
 [First Simulation](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/First-Simulation)  
+[HowKitColliderWorks](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/HowKitColliderWorks)  
 [LoadAndSaveSimulationParams](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/LoadAndSaveSimulationParams)  
 [LoadAndSaveSimulationImage](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/LoadAndSaveSimulationImage)  
 [MultiThreading](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/MultiThreading)  

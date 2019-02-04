@@ -23,7 +23,7 @@
 ### _Simulation Rate_
 
     In some case, the simulation update rate is not critical for the final result.
-	Slow down the Fixupdate rate used by BoidsManager.
+	Slow down the FixUpdate rate.
 	
 ### _NeighbourHood Update_
 
