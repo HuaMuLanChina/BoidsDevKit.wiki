@@ -19,4 +19,6 @@ Kit Sphere collider 3d only calculate vector2 force.(fixed in 1.01)
 
 AtomicUpdater did not pause FixUpdate when `IsPause = true`.(fixed in 1.01)
 
-For Android and Linux still have bug in multithread simulaltion mode. Slow down the fixed time step to 0.05 may help.
+### _Version 1.01_
+
+For Android and Linux still have bug in multithread simulaltion mode(found only with unity 2018). Slow down the fixed time step to 0.05 may help.(fixed in 1.02)
