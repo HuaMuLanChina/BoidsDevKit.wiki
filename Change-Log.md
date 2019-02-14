@@ -15,6 +15,6 @@ Bug Fix: Kit Sphere collider 3d only calculate vector2 force.
 
 Bug Fix: AtomicUpdater did not pause FixUpdate when `IsPause = true`.
 
-### _Version 1.02_
+### _Version 1.02(revision:156)_
 
 Bug fix: Multithreading bug in unity2018 under linux and android platform.
