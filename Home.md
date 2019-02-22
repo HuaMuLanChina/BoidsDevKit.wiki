@@ -2,7 +2,15 @@
 
   ![BoidsDevKitGitHub](https://github.com/HuaMuLanChina/BoidsDevKit/wiki/Images/BoidsDevKitGitHub.png)
 
-  *[BoidsDevKit](https://www.assetstore.unity3d.com/#!/content/137916#)* is a toolset for simulating flock behaviour in Unity.  
+  [EN]
+  *[BoidsDevKit](https://www.assetstore.unity3d.com/#!/content/137916#)* is an artistic creation toolset for simulating flock behaviour in Unity.
+  The simulation is base on flock simulation thoery from Craig Reynolds and Autonomous Agents AI thoery.
+  Current support Unity version from 5.5 to 2018.3. The aim of this toolset is to build an applicable toolset for VR/AR/Interactive app/in game 
+  flock-like simulation. This toolset is also want to be applicable of particle\biology\machinery flock behaviour simulation.
+  
+  [CN]
+  BoidsDevKit是基于Craig Reynolds 的群体行为模拟算法和Autonomous Agents人工智能理论研发的艺术创作工具。实现基于Unity引擎平台（支持5.5.4以上版本）。
+  研发的目标是将整个理论应用于VR，AR，互动多媒体，游戏中的相关群体模拟。具体可以用于模拟粒子类，生物类，机械类等类型的群体模拟应用。
   
   [AssetStore](https://www.assetstore.unity3d.com/#!/content/137916#)  
   [bilibili video list](https://www.bilibili.com/video/av35041909/)  
